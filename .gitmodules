@@ -1,0 +1,3 @@
+[submodule "external/AudioX"]
+	path = external/AudioX
+	url = https://github.com/ZeyueT/AudioX.git

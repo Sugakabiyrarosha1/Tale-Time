@@ -1,0 +1,29 @@
+{
+  "items": {
+    "5d112d448ec74bb937c3d54926fd7a2da353f0e9": {
+      "path": "C:\\Harosha\\ML Projects\\Audiobook\\index-tts\\voice_library\\5d112d448ec74bb937c3d54926fd7a2da353f0e9.mp3",
+      "name": "wolf",
+      "duration": 17.043
+    },
+    "fda18fc335bf21946c2144641b7bbf0d930d71ce": {
+      "path": "C:\\Harosha\\ML Projects\\Audiobook\\index-tts\\voice_library\\fda18fc335bf21946c2144641b7bbf0d930d71ce.wav",
+      "name": "Narrator",
+      "duration": 6.533
+    },
+    "1d20c61fa4686ddceb054b12dda50940dc35690c": {
+      "path": "C:\\Harosha\\ML Projects\\Audiobook\\index-tts\\voice_library\\1d20c61fa4686ddceb054b12dda50940dc35690c.wav",
+      "name": "Mom",
+      "duration": 6.486
+    },
+    "39d4d1c5d7a896dfc7a7c22f222c0033e209b44a": {
+      "path": "C:\\Harosha\\ML Projects\\Audiobook\\index-tts\\voice_library\\39d4d1c5d7a896dfc7a7c22f222c0033e209b44a.wav",
+      "name": "Grandma",
+      "duration": 3.625
+    },
+    "e1f0f4a48b5bbe0e4646c98352b3c69d1a3544bf": {
+      "path": "C:\\Harosha\\ML Projects\\Audiobook\\index-tts\\voice_library\\e1f0f4a48b5bbe0e4646c98352b3c69d1a3544bf.mp3",
+      "name": "Little red riding hood",
+      "duration": 34.412
+    }
+  }
+}

@@ -2,30 +2,186 @@
 .mypy_cache/
 .ruff_cache/
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
 .idea/
 .vscode/
+*.swp
+*.swo
+*~
+.DS_Store
 
 # Environments.
 .venv*/
 venv*/
 conda_env*/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
 
 # Python Bytecode.
 *.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.egg
 
 # Distribution/Packaging.
 /build/
 /dist/
 *.egg-info/
 .pypirc
+*.whl
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.spyderproject
+.spyproject
 
 # Operating System Junk.
 *.DS_Store
 Thumbs.db
 desktop.ini
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
 
-# IndexTTS.
+# IndexTTS - Model Checkpoints (keep config files)
 /cache/
 /checkpoints/*
 !/checkpoints/*.yaml
+!/checkpoints/*.md
+!/checkpoints/README.md
+
+# Outputs and Generated Files
 /outputs/
+/outputs/**/*
+!/outputs/.gitkeep
+*.wav
+*.mp3
+*.mp4
+*.flac
+*.ogg
+*.aac
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+
+# API Keys and Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+.secrets/
+config.ini
+config.local.ini
+*_secret.py
+*_secrets.py
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Model Weights (large files)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.pb
+*.onnx
+*.tflite
+
+# Audio Processing Temporary Files
+*.tmp.wav
+*.tmp.mp3
+temp_audio/
+temp/
+
+# Emotion Detection Data
+/Emotion-detection/data/outputs/
+/Emotion-detection/data/artifacts/
+
+# Voice Library Cache
+/voice_library/*.wav
+/voice_library/*.mp3
+!/voice_library/library_index.json
+
+# Prompts (user-generated content)
+/prompts/*.wav
+/prompts/*.mp3
+
+# External Dependencies (if cloned)
+/external/AudioX/model/
+/external/AudioX/demo_result/
+
+# Test Outputs
+test_outputs/
+test_results/
+
+# Coverage Reports
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Profiling
+*.prof
+*.lprof
+
+# OS-specific
+# Windows
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Project-specific
+audiobook_error.log
+*.manifest.json
+tagged_transcript.txt

@@ -29,6 +29,7 @@ dependencies = [
   # WARNING: Ensure that you don't have a local `uv.toml` which overrides PyPI
   # while generating the lockfile: https://github.com/astral-sh/uv/issues/15741
   "accelerate==1.8.1",
+  "beautifulsoup4>=4.13.5",
   "cn2an==0.5.22",
   "cython==3.0.7",
   "descript-audiotools==0.7.2",
@@ -39,6 +40,7 @@ dependencies = [
   "json5==0.10.0",
   "keras==2.9.0",
   "librosa==0.10.2.post1",
+  "lxml>=6.0.2",
   "matplotlib==3.8.2",
   "modelscope==1.27.0",
   "munch==4.0.0",
@@ -47,6 +49,8 @@ dependencies = [
   "omegaconf>=2.3.0",
   "opencv-python==4.9.0.80",
   "pandas==2.3.2",
+  "pypdf>=6.1.0",
+  "requests>=2.32.5",
   "safetensors==0.5.2",
   "sentencepiece>=0.2.1",
   "tensorboard==2.9.1",
@@ -56,7 +60,6 @@ dependencies = [
   "torchaudio==2.8.*",
   "tqdm>=4.67.1",
   "transformers==4.52.1",
-
   # Use "wetext" on Windows/Mac, otherwise "WeTextProcessing" on Linux.
   "wetext>=0.0.9; sys_platform != 'linux'",
   "WeTextProcessing; sys_platform == 'linux'",
@@ -73,8 +76,8 @@ deepspeed = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/index-tts/index-tts"
-Repository = "https://github.com/index-tts/index-tts.git"
+Homepage = "https://github.com/Sugakabiyrarosha1/Tale-Time"
+Repository = "https://github.com/Sugakabiyrarosha1/Tale-Time.git"
 
 [project.scripts]
 # Set the installed binary names and entry points.
